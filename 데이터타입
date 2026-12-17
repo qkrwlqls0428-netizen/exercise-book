@@ -1,0 +1,23 @@
+#include <stdio.h>
+
+int main(void) {
+	
+	float a = 3.14;
+	printf("a: %f\n", a); // float = %f
+
+	unsigned char b = 200;
+	printf("b: %d\n", b); // unsigned char = %d
+
+	int i = 100;
+	printf("i: %d\n", i); // int = %d
+
+	unsigned int c = 2200000000;
+	printf("c: %u\n", c); // unsigned int = %u
+
+	long long d = 40000000000;
+	printf("d: %lld\n", d); // long long = %lld
+
+
+	return 0;
+
+}
